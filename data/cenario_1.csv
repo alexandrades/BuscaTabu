@@ -1,0 +1,42 @@
+Indice,Nome,Leciona
+0,Alvaro,2
+1,Luciana,4
+2,Elverton,0;1;37
+25,Substituto,3
+
+Indice,Nome,Capacidade,CH,Salas
+0,LP I,30,30,1;2;3;4;5;6;7;8;9
+1,Algoritmos,60,60,0;2;3;4;5;7;8;9
+2,Int. Logica,60,60,0;2;3;4;5;7;8;9
+3,Int. Ccomp,60,60,0;2;3;4;5;7;8;9
+4,Mat I,60,60,0;2;3;4;5;7;8;9
+37,LP I A,30,30,1;2;3;4;5;6;7;8;9
+
+Indice,Sala,Capacidade
+0,102,60
+1,209,30
+2,302,60
+3,303,60
+4,111,60
+5,117,60
+6,109,30
+7,121,60
+7,212,60
+8,302B,60
+9,115,60
+
+Indice,Dia
+0,Segunda-feira
+1,Terça-feira
+2,Quarta-feira
+3,Quinta-feira
+4,Sexta-feira
+
+Indice,Intervalo
+0,08-10
+1,10-12
+2,13-15
+3,15-17
+
+Indice,Periodo,Disciplinas
+0,1,0;1;2;3;4;37
